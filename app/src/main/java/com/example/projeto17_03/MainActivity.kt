@@ -172,7 +172,6 @@ fun GalleryScreen(userName: String) {
                                 Text(item.title, style = MaterialTheme.typography.bodyMedium)
 
                                 IconButton(onClick = {
-                                    // Atualiza a lista disparando a recomposição
                                     images[index] = item.copy(isLiked = !item.isLiked)
                                 }) {
                                     Icon(
